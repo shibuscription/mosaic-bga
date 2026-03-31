@@ -1,0 +1,10 @@
+# local editor settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# logs / temp
+*.log
+*.tmp
